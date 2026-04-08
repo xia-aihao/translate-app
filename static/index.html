@@ -78,6 +78,18 @@
     text-transform: uppercase;
   }
 
+  header span.subtitle a {
+    color: var(--text-dim);
+    text-decoration: none;
+    border-bottom: 1px solid var(--border);
+    transition: color 0.2s, border-color 0.2s;
+  }
+
+  header span.subtitle a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+
   /* Main container */
   .container {
     width: 100%;
@@ -336,7 +348,7 @@
 
 <header>
   <h1>Translate</h1>
-  <span class="subtitle">powered by TranslateGemma</span>
+  <span class="subtitle">powered by <a href="https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/" target="_blank" rel="noopener">TranslateGemma</a></span>
 </header>
 
 <div class="container">
